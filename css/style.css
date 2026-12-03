@@ -1,0 +1,264 @@
+html {
+    box-sizing: border-box;
+}
+
+*, *::before, *::after {
+    box-sizing: inherit;
+}
+
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    color: #1a1a1a;
+    background-color: #ffffff;
+}
+
+.container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 155px 10px;
+}
+
+header {
+    background-color: #4694DC;
+    padding: 130px 0 105px;
+    color: #fff;
+}
+
+.header_title {
+    font-size: 56px;
+    font-weight: 600;
+    line-height: 1;
+    margin: 3px 0 25px;
+    color: #fff;
+    letter-spacing: 3px;
+}
+
+.header_text {
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 26px;
+    max-width: 440px;
+    letter-spacing: 1px;
+    margin: 0 0 50px;
+    color: rgba(255, 255, 255, 0.95);
+}
+
+.header_button {
+    border: none;
+    width: 196px;
+    height: 62px;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: inherit;
+    background-color: #ffffff;
+    color: #1a1a1a;
+    cursor: pointer;
+}
+
+.services {
+    padding: 105px 0 140px;
+}
+
+.block {
+    text-align: center;
+    margin-bottom: 95px;
+}
+
+.block_title {
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    margin: 0px 0 28px;
+    color: #1a1a1a;
+}
+
+.block_text {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 26px;
+    color: #9CA3AF;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.services_items {
+    display: flex;
+    justify-content: space-evenly;
+    max-width: 1000px;
+    padding-top: 15px;
+    margin: 0 auto;
+}
+
+.services_item {
+    flex: 0 0 200px;
+    text-align: center;
+}
+
+.services_img {
+    display: block;
+    width: 45px;
+    height: 45px;
+    line-height: 45px;
+    font-size: 40px;
+    font-style: normal;
+    color: #4a90d9;
+    margin: 0 auto 32px;
+}
+
+.services_title {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    margin: 0;
+    color: #9CA3AF;
+}
+
+.talent {
+    padding: 50px 0 140px;
+}
+
+.talent .block {
+    margin-bottom: 95px;
+}
+
+.team_members {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1080px;
+    margin: 0 auto;
+}
+
+.team_member {
+    flex: 1 1 0;
+    max-width: 275px;
+    display: flex;
+    align-items: center;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+    padding: 0 22px;
+}
+
+.team_avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 14px;
+    flex-shrink: 0;
+}
+
+.team_info {
+    text-align: left;
+    min-width: 0;
+}
+
+.team_name {
+    font-size: 14px;
+    font-weight: 500;
+    margin: 0 0 3px;
+    color: #1a1a1a;
+    line-height: 1.3;
+}
+
+.team_position {
+    font-size: 12px;
+    font-style: italic;
+    font-weight: 400;
+    margin: 0;
+    color: #9CA3AF;
+    line-height: 1.3;
+}
+
+@media (max-width: 1200px) {
+    .container {
+        padding: 0 80px;
+    }
+    .header_title {
+        font-size: 52px;
+    }
+    .services_items,
+    .team_members {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 992px) {
+    .container {
+        padding: 0 40px;
+    }
+    header {
+        padding: 90px 0 70px;
+    }
+    .header_title {
+        font-size: 44px;
+    }
+    .services {
+        padding: 90px 0;
+    }
+    .talent {
+        padding: 0 0 90px;
+    }
+    .block {
+        margin-bottom: 60px;
+    }
+    .services_items {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 40px;
+    }
+    .services_item {
+        flex: 0 0 240px;
+    }
+    .team_members {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    .team_member {
+        flex: 1 1 300px;
+    }
+}
+
+@media (max-width: 620px) {
+    .container {
+        padding: 0 20px;
+    }
+    header {
+        padding: 70px 0 50px;
+    }
+    .header_title {
+        font-size: 34px;
+        margin-bottom: 26px;
+    }
+    .header_text {
+        margin-bottom: 34px;
+    }
+    .header_button {
+        width: 100%;
+        max-width: 240px;
+    }
+    .block_title {
+        font-size: 16px;
+    }
+    .services_items {
+        flex-direction: column;
+        align-items: center;
+        gap: 45px;
+    }
+    .services_item {
+        flex: 0 0 auto;
+        max-width: 280px;
+    }
+    .team_members {
+        flex-direction: column;
+        align-items: center;
+    }
+    .team_member {
+        flex: 0 0 auto;
+        width: 100%;
+        max-width: 340px;
+    }
+}
